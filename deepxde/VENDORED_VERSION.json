@@ -1,0 +1,11 @@
+{
+  "package": "DeepXDE",
+  "release_baseline": "v1.15.0",
+  "git_describe": "v1.15.0-7-g0ffcbed",
+  "commit": "0ffcbed84c38146a61650b92a094dd855a14d1f4",
+  "commit_date": "2026-06-24T22:33:39+08:00",
+  "repository": "https://github.com/lululxvi/deepxde",
+  "commit_url": "https://github.com/lululxvi/deepxde/commit/0ffcbed84c38146a61650b92a094dd855a14d1f4",
+  "release_url": "https://github.com/lululxvi/deepxde/releases/tag/v1.15.0",
+  "source_status": "The vendored Python source is byte-identical to this official upstream commit; this JSON file is project metadata added outside the upstream source snapshot."
+}

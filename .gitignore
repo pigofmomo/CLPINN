@@ -1,0 +1,42 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.idea/
+.vscode/
+.agents/
+.codex/
+.DS_Store
+.deepxde/
+
+# Local experiment data and generated outputs
+data/cases/*/*
+!data/cases/*/README.md
+data/reference_truth/
+runs/
+results/runs/
+external_baselines/results/
+*.pt
+*.pth
+*.ckpt
+*.dat
+*.log
+
+# Paper and local working material
+docs/paper/
+archive/*
+!archive/deepxde_old/
+!archive/deepxde_old/**
+
+# Keep generated Python caches excluded even inside the legacy test snapshot.
+__pycache__/
+*.py[cod]
+*.bak_*
+*.pre_*
