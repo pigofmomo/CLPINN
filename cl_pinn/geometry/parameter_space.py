@@ -1,8 +1,7 @@
 """Discrete parameter spaces used by parameterized PINN experiments.
 
 The parameter space is geometrically a box, but parameter selection is limited
-to a user-provided grid.  This module depends on the vendored upstream
-``deepxde`` package and does not import the historical ``deepxde_old`` fork.
+to a user-provided grid.  This module uses the vendored upstream ``deepxde`` package.
 """
 
 from __future__ import annotations

@@ -31,7 +31,6 @@ base ACR2-arch training run.
 ```text
 cl_pinn/                  CL-PINN source, experiment entry points, and tests
 deepxde/                  Read-only DeepXDE snapshot used by this release
-archive/deepxde_old/      Small frozen first-version snapshot for regression tests
 external_baselines/       Controlled baseline implementations
 results/                  Small aggregate tables only
 docs/                     Data and reproducibility notes
@@ -40,8 +39,7 @@ tools/                    Environment validation helpers
 
 This is intentionally a lightweight code release. Raw checkpoints, training
 logs, per-run arrays, full reference datasets, paper-revision files, and local
-archives are not included. The only retained archive is the sub-megabyte legacy
-code snapshot required by three compatibility tests. See [docs/DATA.md](docs/DATA.md) and
+archives are not included. See [docs/DATA.md](docs/DATA.md) and
 [docs/REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md).
 
 ## Installation
@@ -56,10 +54,6 @@ python -m pip install --upgrade pip
 python -m pip install -e ".[test,bayesian]"
 export DDE_BACKEND=pytorch
 ```
-
-`pinnparam-requirements-lock.txt` records the environment used for the final
-experiments. CUDA-specific packages in that file should not be installed
-blindly on a different platform.
 
 ## Validation
 
@@ -110,13 +104,9 @@ The vendored DeepXDE revision is recorded in
 comparisons are described in
 [`external_baselines/README.md`](external_baselines/README.md).
 
-## Citation
-
-Please cite the associated CL-PINN paper when using this implementation. The
-final bibliographic record can be added here after publication.
-
 ## License
 
 No project-level open-source license is asserted in this release; absent a
-separate license, all rights remain with the authors. Third-party components
-remain subject to their respective upstream licenses.
+separate license, all rights remain with the authors. The vendored DeepXDE
+source remains under LGPL-2.1; see [`deepxde/LICENSE`](deepxde/LICENSE) and
+[`deepxde/VENDORED_VERSION.json`](deepxde/VENDORED_VERSION.json).
