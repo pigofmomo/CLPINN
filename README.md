@@ -104,6 +104,16 @@ The vendored DeepXDE revision is recorded in
 comparisons are described in
 [`external_baselines/README.md`](external_baselines/README.md).
 
+## DeepXDE attribution
+
+This project builds on and vendors a read-only snapshot of
+[DeepXDE](https://github.com/lululxvi/deepxde). When using this repository,
+please also cite:
+
+> Lu, L., Meng, X., Mao, Z., and Karniadakis, G. E. (2021). DeepXDE: A deep
+> learning library for solving differential equations. *SIAM Review*, 63(1),
+> 208--228. https://doi.org/10.1137/19M1274067
+
 ## License
 
 No project-level open-source license is asserted in this release; absent a
