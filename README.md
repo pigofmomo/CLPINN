@@ -122,6 +122,7 @@ source remains under LGPL-2.1; see [`deepxde/LICENSE`](deepxde/LICENSE) and
 [`deepxde/VENDORED_VERSION.json`](deepxde/VENDORED_VERSION.json).
 
 ## Cite this Article
+```
 @misc{chen2026continuallearningphysicsinformedneuralnetworks,
       title={Continual-Learning Physics-Informed Neural Networks for Parameterized Partial Differential Equations}, 
       author={Xujia Chen and Xinyue Hu and Letian Chen and Yi Liu and Wenhui Fan},
@@ -131,3 +132,4 @@ source remains under LGPL-2.1; see [`deepxde/LICENSE`](deepxde/LICENSE) and
       primaryClass={cs.LG},
       url={https://arxiv.org/abs/2608.04778}, 
 }
+```
